@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RealEstate Featured Properties</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="container nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▣</span>
+            <a href="Home.html">FindHome</a>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="nav-links">
+            <a href="Home.html" class="active">Home</a>
+            <a href="Properties.html">Properties</a>
+            <a href="Buy.html">Buy</a>
+            <a href="Rent.html">Rent</a>
+            <a href="Agent.html">Agent</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+
+        <!-- CTA Button -->
+        <a href="Properties.html" class="btn-primary">View Properties</a>
+
+        <!-- Mobile Menu -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+
+
+<!-- ================= FEATURED PROPERTY PAGE ================= -->
+<section class="property-details-page">
+
+    <div class="property-container">
+
+        <!-- Breadcrumb -->
+        <p class="breadcrumb">
+            <a href="Home.html">Home</a> / 123 Maple Street
+        </p>
+
+        <!-- Property Image -->
+        <div class="property-image-wrapper">
+            <img src="Images/img24.jpg" alt="Property Image">
+        </div>
+
+        <!-- Price -->
+        <h2 class="property-price">$850,000</h2>
+
+        <!-- Address -->
+        <p class="property-address">
+            123 Maple Street, Los Angeles, CA 90001
+        </p>
+
+        <!-- Buttons -->
+        <div class="property-buttons">
+            <a href="Agent.html">
+            <button class="btn-primary">Contact Agent</button>
+            </a>
+            <button class="btn-secondary">Book Visit</button>
+        </div>
+
+        <!-- Overview -->
+        <h3 class="overview-title">Property Overview</h3>
+
+        <!-- Row 1 -->
+        <div class="overview-row">
+            <div class="overview-item">
+                <h4>Property Type</h4>
+                <p>Single Family Home</p>
+            </div>
+
+            <div class="overview-item">
+                <h4>Bedrooms</h4>
+                <p>4</p>
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="overview-row">
+            <div class="overview-item">
+                <h4>Bathrooms</h4>
+                <p>3</p>
+            </div>
+
+            <div class="overview-item">
+                <h4>Size</h4>
+                <p>2500 sq ft</p>
+            </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="overview-row">
+            <div class="overview-item">
+                <h4>Year Built</h4>
+                <p>2015</p>
+            </div>
+
+            <div class="overview-item">
+                <h4>Parking</h4>
+                <p>2 - Car Garage</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= AMENITIES SECTION ================= -->
+<section class="amenities-section">
+
+    <div class="property-container">
+
+        <!-- Amenities -->
+        <h3 class="section-subtitle">Amenities</h3>
+
+        <ul class="amenities-list">
+            <li>Swimming Pool</li>
+            <li>Private Garage</li>
+            <li>Central Air Conditioning</li>
+            <li>Modern Kitchen</li>
+            <li>Large Backyard</li>
+            <li>24/7 Security</li>
+        </ul>
+
+        <!-- Description -->
+        <h3 class="section-subtitle">Description</h3>
+
+        <p class="property-description">
+            This beautiful single-family home offers a perfect blend of luxury and comfort.
+            Featuring spacious interiors and high-quality finishes, the property is designed
+            for modern living. The open-concept layout provides plenty of natural light,
+            while the outdoor space is ideal for relaxation and entertainment.
+            Located in a prime neighborhood, this home ensures convenience and accessibility.
+        </p>
+
+        <!-- Location -->
+        <h3 class="section-subtitle">Location</h3>
+
+        <div class="location-image-wrapper">
+            <img src="Images/map1.png" alt="Location Map">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-top">
+        <div class="container footer-links">
+
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+
+            <div class="social-icons">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <p>© 2023 FindHome. All rights reserved.</p>
+
+        </div>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RealEstate Rent</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="container nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▣</span>
+            <a href="Home.html">FindHome</a>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="Properties.html">Properties</a>
+            <a href="Buy.html">Buy</a>
+            <a href="Rent.html" class="active">Rent</a>
+            <a href="Agent.html">Agent</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+
+        <!-- CTA Button -->
+        <a href="Properties.html" class="btn-primary">View Properties</a>
+
+        <!-- Mobile Menu -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+
+
+<section class="rent-page">
+  <div class="containerr">
+
+    <!-- Title -->
+    <div class="rent-header">
+      <h1>Rent a Home</h1>
+      <p>Find the perfect rental property that fits your lifestyle.</p>
+    </div>
+
+    <!-- Search Box -->
+    <div class="rent-search">
+      <i class="fa fa-search"></i>
+      <input type="text" placeholder="Search by city, neighbourhood, address">
+    </div>
+
+    <!-- Filters -->
+    <div class="rent-filters">
+      <div class="filter-box">
+        Rent <i class="fa fa-chevron-down"></i>
+      </div>
+      <div class="filter-box">
+        All Filters <i class="fa fa-chevron-down"></i>
+      </div>
+    </div>
+
+    <!-- Subtitle -->
+    <h2 class="rent-subtitle">Home for Rent</h2>
+
+    <!-- Cards -->
+    <div class="rent-cards">
+      <div class="rent-card" onclick="location.href='property-details.html'">
+        <img src="Images/img1.jpg" alt="">
+        <h3>$1,200 / month</h3>
+        <p>Modern 2-bedroom apartment near downtown.</p>
+      </div>
+
+      <div class="rent-card" onclick="location.href='property-details.html'">
+        <img src="Images/img2.jpg" alt="">
+        <h3>$900 / month</h3>
+        <p>Cozy studio apartment close to metro station.</p>
+      </div>
+
+      <div class="rent-card" onclick="location.href='property-details.html'">
+        <img src="Images/img17.jpg" alt="">
+        <h3>$1,500 / month</h3>
+        <p>Spacious home with balcony and parking.</p>
+      </div>
+
+      <div class="rent-card" onclick="location.href='property-details.html'">
+        <img src="Images/img18.jpg" alt="">
+        <h3>$1,000 / month</h3>
+        <p>Well-maintained apartment in quiet area.</p>
+      </div>
+
+      <div class="rent-card" onclick="location.href='property-details.html'">
+        <img src="Images/img19.jpg" alt="">
+        <h3>$1,800 / month</h3>
+        <p>Luxury penthouse with city views.</p>
+      </div>
+
+      <div class="rent-card" onclick="location.href='property-details.html'">
+        <img src="Images/img11.jpg" alt="">
+        <h3>$750 / month</h3>
+        <p>Compact rental ideal for students.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-top">
+        <div class="container footer-links">
+
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+
+            <div class="social-icons">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <p>© 2023 FindHome. All rights reserved.</p>
+
+        </div>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

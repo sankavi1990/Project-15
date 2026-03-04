@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FindHome</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="container nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▣</span>
+            <a href="Home.html">FindHome</a>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="Properties.html">Properties</a>
+            <a href="Buy.html">Buy</a>
+            <a href="Rent.html">Rent</a>
+            <a href="Agent.html">Agent</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+
+        <!-- CTA Button -->
+        <a href="Properties.html" class="btn-primary">View Properties</a>
+
+        <!-- Mobile Menu -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+
+    <div class="hero-overlay">
+        <h1>Find your dream home</h1>
+        <p>Explore a wide range of properties for sale and rent in your desired location.</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Enter an address, neighborhood, city, or ZIP">
+            <button onclick="searchProperty()">Search</button>
+        </div>
+    </div>
+
+</section>
+
+<!-- ================= FEATURED PROPERTIES ================= -->
+<section class="featured section">
+    <div class="container">
+
+        <h2 class="section-title">Featured Properties</h2>
+
+        <div class="property-grid">
+
+            <a href="Featured_properties.html" class="property-card">
+                <img src="Images/img2.jpg" alt="">
+                <div class="property-info">
+                    <h3>Luxury Home in the Hills</h3>
+                    <p>5 beds · 4 baths · 4,500 sq ft</p>
+                </div>
+            </a>
+
+            <a href="Featured_properties.html" class="property-card">
+                <img src="Images/img3.jpg" alt="">
+                <div class="property-info">
+                    <h3>Cozy Apartment in the City</h3>
+                    <p>2 beds · 2 baths · 1,200 sq ft</p>
+                </div>
+            </a>
+
+            <a href="Featured_properties.html" class="property-card">
+                <img src="Images/img4.jpg" alt="">
+                <div class="property-info">
+                    <h3>Family House with a Garden</h3>
+                    <p>4 beds · 3 baths · 2,800 sq ft</p>
+                </div>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= BUY OR RENT ================= -->
+<section class="buy-rent section">
+    <div class="container">
+
+        <h2 class="section-title-left">Buy or Rent</h2>
+
+        <div class="buy-rent-grid">
+
+            <a href="Buy.html" class="buy-card">
+                <img src="Images/img5.jpg" alt="">
+                <div class="buy-info">
+                    <h3>Buy a Home</h3>
+                    <p>Find your dream home from our curated listings.</p>
+                </div>
+            </a>
+
+            <a href="Rent.html" class="buy-card">
+                <img src="Images/img6.jpg" alt="">
+                <div class="buy-info">
+                    <h3>Rent a Property</h3>
+                    <p>Browse rental homes in your preferred location.</p>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="why section">
+    <div class="container">
+
+        <h2 class="section-title-left">Why choose us?</h2>
+
+        <h3 class="why-main-title">Your trusted real estate partner</h3>
+
+        <p class="why-desc">
+            We provide reliable property solutions with transparency and expertise.
+            Our mission is to help you make confident real estate decisions.
+        </p>
+
+        <div class="why-cards">
+
+            <div class="why-card">
+                <div class="icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <h4>Smart Search</h4>
+                <p>Advanced filters to help you quickly find properties that match your needs.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="icon"><i class="fa-solid fa-house"></i></div>
+                <h4>Wide Range of Homes</h4>
+                <p>Explore apartments, villas, and commercial spaces in prime locations.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="icon"><i class="fa-solid fa-users"></i></div>
+                <h4>Trusted by Clients</h4>
+                <p>Thousands of happy buyers and renters trust our services every day.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= CTA SECTION ================= -->
+<section class="cta-section section">
+    <div class="container cta-container">
+
+        <h2>Ready to Find Your Dream Home?</h2>
+        <p>Get in touch with our team today to start your property search.</p>
+
+        <a href="Contact.html" class="btn-primary cta-btn">Contact Us</a>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-top">
+        <div class="container footer-links">
+
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+
+            <div class="social-icons">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <p>© 2023 FindHome. All rights reserved.</p>
+
+        </div>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RealEstate Contact</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="container nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▣</span>
+            <a href="Home.html">FindHome</a>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="Properties.html">Properties</a>
+            <a href="Buy.html">Buy</a>
+            <a href="Rent.html">Rent</a>
+            <a href="Agent.html">Agent</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html" class="active">Contact</a>
+        </nav>
+
+        <!-- CTA Button -->
+        <a href="Properties.html" class="btn-primary">View Properties</a>
+
+        <!-- Mobile Menu -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+
+
+<!-- ================= CONTACT PAGE ================= -->
+<section class="contact-page">
+
+    <div class="contact-container">
+
+        <h1 class="contact-title">Contact Us</h1>
+
+        <p class="contact-desc">
+            Have questions or need assistance? Get in touch with our team today.
+        </p>
+
+        <form id="contactForm" class="contact-form">
+
+            <label>Name</label>
+            <input type="text" placeholder="Your Name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Your Email" required>
+
+            <label>Phone</label>
+            <input type="tel" placeholder="Your Phone" required>
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn-primary submit-btn">
+                Submit
+            </button>
+
+            <p id="successMessage" class="success-message"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ================= OUR OFFICE SECTION ================= -->
+<section class="office-section">
+
+    <div class="office-container">
+
+        <h2 class="office-title">Our Office</h2>
+
+        <p class="office-desc">
+            Visit our office or reach out through the details below.
+        </p>
+
+        <div class="office-columns">
+
+            <div class="office-col">
+                <h4>Address</h4>
+                <p>
+                    123 Main Street,<br>
+                    Downtown, New York
+                </p>
+            </div>
+
+            <div class="office-col">
+                <h4>Phone</h4>
+                <p>+1 (123) 456-7890</p>
+            </div>
+
+        </div>
+
+        <div class="office-email">
+            <h4>Email</h4>
+            <p>contact@findhome.com</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= OFFICE IMAGE SECTION ================= -->
+<section class="office-image-section">
+
+    <div class="office-image-wrapper">
+        <img src="Images/map.png" alt="Office Image">
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-top">
+        <div class="container footer-links">
+
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+
+            <div class="social-icons">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <p>© 2023 FindHome. All rights reserved.</p>
+
+        </div>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+

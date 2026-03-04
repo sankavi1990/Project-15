@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RealEstate Property</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="container nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▣</span>
+            <a href="Home.html">FindHome</a>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="Properties.html">Properties</a>
+            <a href="Buy.html" class="active">Buy</a>
+            <a href="Rent.html">Rent</a>
+            <a href="Agent.html">Agent</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+
+        <!-- CTA Button -->
+        <a href="Properties.html" class="btn-primary">View Properties</a>
+
+        <!-- Mobile Menu -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+
+<section class="buy-page">
+  <div class="containerb">
+    <!-- Title and subtitle -->
+    <div class="buy-header">
+      <h1>Buy Properties</h1>
+      <p>Find your dream property from our extensive listings.</p>
+    </div>
+
+    <!-- Search box -->
+    <div class="search-boxb">
+      <input type="text" placeholder="Search by city, address..." />
+      <button><i class="fa fa-search"></i></button>
+    </div>
+
+    <!-- Filter boxes -->
+    <div class="filters">
+      <div class="filter-box">Price</div>
+      <div class="filter-box">Beds</div>
+      <div class="filter-box">Baths</div>
+      <div class="filter-box">More filters</div>
+    </div>
+  </div>
+
+
+
+
+<!-- Property Cards -->
+<div class="property-cards">
+  <div class="card" onclick="location.href='Saved_properties.html'">
+    <img src="Images/img13.jpg" alt="Property 1">
+    <h3>$250,000</h3>
+    <p>Beautiful 3-bedroom apartment in the city center.</p>
+  </div>
+  <div class="card" onclick="location.href='Saved_properties.html'">
+    <img src="Images/img14.jpg" alt="Property 2">
+    <h3>$320,000</h3>
+    <p>Spacious villa with a private garden and pool.</p>
+  </div>
+  <div class="card" onclick="location.href='Saved_properties.html'">
+    <img src="Images/img15.jpg" alt="Property 3">
+    <h3>$180,000</h3>
+    <p>Modern studio apartment close to public transport.</p>
+  </div>
+  <div class="card" onclick="location.href='Saved_properties.html'">
+    <img src="Images/img16.jpg" alt="Property 4">
+    <h3>$400,000</h3>
+    <p>Luxury penthouse with panoramic city views.</p>
+  </div>
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-top">
+        <div class="container footer-links">
+
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+
+            <div class="social-icons">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <p>© 2023 FindHome. All rights reserved.</p>
+
+        </div>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

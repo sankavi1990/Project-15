@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RealEstate Agent</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="container nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▣</span>
+            <a href="Home.html">FindHome</a>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="Properties.html">Properties</a>
+            <a href="Buy.html">Buy</a>
+            <a href="Rent.html">Rent</a>
+            <a href="Agent.html" class="active">Agent</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+
+        <!-- CTA Button -->
+        <a href="Properties.html" class="btn-primary">View Properties</a>
+
+        <!-- Mobile Menu -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+
+
+
+<section class="agent-page">
+  <div class="containera">
+
+    <!-- Title and main search -->
+    <div class="agent-header">
+      <h1>Find an Agent</h1>
+      <div class="main-search">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="City, neighbourhood, address">
+      </div>
+    </div>
+
+    <!-- Find agent by name -->
+    <h2 class="subtitle">Find agent by name</h2>
+    <input type="text" class="name-search" placeholder="Agent Name">
+
+    <!-- Browse agents by location -->
+    <h2 class="subtitle">Browse agents by location</h2>
+    <input type="text" class="location-search" placeholder="City">
+    <input type="text" class="location-search" placeholder="Neighbourhood">
+
+  </div>
+
+<!-- Featured Agents Section -->
+<div class="featured-agents">
+  <h2 class="subtitle">Featured Agents</h2>
+
+  <div class="agents-row">
+
+    <div class="agent-card">
+      <img src="Images/img20.jpg" alt="Agent">
+      <h3>John Smith</h3>
+      <p>5 Years Experience</p>
+    </div>
+
+    <div class="agent-card">
+      <img src="Images/img21.jpg" alt="Agent">
+      <h3>Emma Johnson</h3>
+      <p>8 Years Experience</p>
+    </div>
+
+    <div class="agent-card">
+      <img src="Images/img22.jpg" alt="Agent">
+      <h3>Michael Lee</h3>
+      <p>6 Years Experience</p>
+    </div>
+
+    <div class="agent-card">
+      <img src="Images/img23.jpg" alt="Agent">
+      <h3>Sophia Brown</h3>
+      <p>10 Years Experience</p>
+    </div>
+
+    <div class="agent-card">
+      <img src="Images/img20.jpg" alt="Agent">
+      <h3>David Wilson</h3>
+      <p>7 Years Experience</p>
+    </div>
+
+    <div class="agent-card">
+      <img src="Images/img22.jpg" alt="Agent">
+      <h3>Olivia Davis</h3>
+      <p>4 Years Experience</p>
+    </div>
+
+  </div>
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-top">
+        <div class="container footer-links">
+
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container footer-bottom-content">
+
+            <div class="social-icons">
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <p>© 2023 FindHome. All rights reserved.</p>
+
+        </div>
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
